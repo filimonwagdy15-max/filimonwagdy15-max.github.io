@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.filimonwagdy15_max.twa",
+        "sha256_cert_fingerprints": ["D8:B6:0F:11:BD:FE:15:3E:75:DA:EC:B7:A6:7D:60:1F:7A:1B:0D:62:2A:77:A5:CD:21:C0:FB:E4:7F:F5:00:60"]
+      }
+    }]
